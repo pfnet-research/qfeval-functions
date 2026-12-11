@@ -205,9 +205,9 @@ W_2[i] = \sum_{j=0}^{i} w_{ij}^2.\]</div>
 <dd class="field-odd"><ul class="simple">
 <li><p><strong>x</strong> (<em>Tensor</em>) -- 最初の入力テンソル。</p></li>
 <li><p><strong>y</strong> (<em>Tensor</em>) -- 第 2 の入力テンソル。<code class="xref py py-attr docutils literal notranslate"><span class="pre">x</span></code> とブロードキャスト可能である必要があります。</p></li>
-<li><p><strong>alpha</strong> (<a class="reference external" href="https://docs.python.org/3/library/functions.html#float" title="(in Python v3.14)"><em>float</em></a>) -- 平滑化係数。範囲は (0, 1) でなければなりません。値が小さいほど、より平滑化され（減衰が緩やかになります）。</p></li>
-<li><p><strong>dim</strong> (<a class="reference external" href="https://docs.python.org/3/library/functions.html#int" title="(in Python v3.14)"><em>int</em></a><em>, </em><em>optional</em>) -- 指数加重移動共分散を計算する次元。デフォルトは -1（最後の次元）です。</p></li>
-<li><p><strong>bias</strong> (<a class="reference external" href="https://docs.python.org/3/library/functions.html#bool" title="(in Python v3.14)"><em>bool</em></a><em>, </em><em>optional</em>) -- True の場合、偏りあり（母集団方式）の加重共分散を返します。False（デフォルト）の場合、pandas と同じバイアス補正を適用します。</p></li>
+<li><p><strong>alpha</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a>) -- 平滑化係数。範囲は (0, 1) でなければなりません。値が小さいほど、より平滑化され（減衰が緩やかになります）。</p></li>
+<li><p><strong>dim</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em>, </em><em>optional</em>) -- 指数加重移動共分散を計算する次元。デフォルトは -1（最後の次元）です。</p></li>
+<li><p><strong>bias</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#bool" title="(in Python v3.15)"><em>bool</em></a><em>, </em><em>optional</em>) -- True の場合、偏りあり（母集団方式）の加重共分散を返します。False（デフォルト）の場合、pandas と同じバイアス補正を適用します。</p></li>
 </ul>
 </dd>
 <dt class="field-even">戻り値<span class="colon">:</span></dt>

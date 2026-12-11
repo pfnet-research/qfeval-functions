@@ -216,10 +216,10 @@ description of the chunked cumulative-statistics algorithm.</p>
 <dd class="field-odd"><ul class="simple">
 <li><p><strong>x</strong> (<em>Tensor</em>) – The first input tensor.</p></li>
 <li><p><strong>y</strong> (<em>Tensor</em>) – The second input tensor. Must be broadcastable with <code class="xref py py-attr docutils literal notranslate"><span class="pre">x</span></code>.</p></li>
-<li><p><strong>span</strong> (<a class="reference external" href="https://docs.python.org/3/library/functions.html#int" title="(in Python v3.14)"><em>int</em></a>) – The size of the sliding window. Must be positive.</p></li>
-<li><p><strong>dim</strong> (<a class="reference external" href="https://docs.python.org/3/library/functions.html#int" title="(in Python v3.14)"><em>int</em></a><em>, </em><em>optional</em>) – The dimension along which to compute the moving covariance.
+<li><p><strong>span</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a>) – The size of the sliding window. Must be positive.</p></li>
+<li><p><strong>dim</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em>, </em><em>optional</em>) – The dimension along which to compute the moving covariance.
 Default is -1 (the last dimension).</p></li>
-<li><p><strong>ddof</strong> (<a class="reference external" href="https://docs.python.org/3/library/functions.html#int" title="(in Python v3.14)"><em>int</em></a><em>, </em><em>optional</em>) – Delta degrees of freedom. The divisor used in the calculation is
+<li><p><strong>ddof</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em>, </em><em>optional</em>) – Delta degrees of freedom. The divisor used in the calculation is
 <code class="docutils literal notranslate"><span class="pre">span</span> <span class="pre">-</span> <span class="pre">ddof</span></code>. Use 0 for population covariance. Must be less
 than <code class="docutils literal notranslate"><span class="pre">span</span></code>; otherwise the result is <code class="docutils literal notranslate"><span class="pre">inf</span></code> or <code class="docutils literal notranslate"><span class="pre">nan</span></code>.
 Default is 1 (sample covariance).</p></li>

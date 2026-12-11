@@ -208,9 +208,9 @@ the number of valid elements <span class="math notranslate nohighlight">\(N_{\te
 tensor.  Infinite values are valid and are ranked as the
 smallest (<span class="math notranslate nohighlight">\(-\infty\)</span>) or the largest (<span class="math notranslate nohighlight">\(+\infty\)</span>)
 values.</p></li>
-<li><p><strong>dim</strong> (<a class="reference external" href="https://docs.python.org/3/library/functions.html#int" title="(in Python v3.14)"><em>int</em></a><em>, </em><em>optional</em>) – The dimension along which to rank elements.
+<li><p><strong>dim</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em>, </em><em>optional</em>) – The dimension along which to rank elements.
 Default is -1 (the last dimension).</p></li>
-<li><p><strong>pct</strong> (<a class="reference external" href="https://docs.python.org/3/library/functions.html#bool" title="(in Python v3.14)"><em>bool</em></a><em>, </em><em>optional</em>) – If <code class="docutils literal notranslate"><span class="pre">True</span></code>, return the percentile rank, i.e., the average
+<li><p><strong>pct</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#bool" title="(in Python v3.15)"><em>bool</em></a><em>, </em><em>optional</em>) – If <code class="docutils literal notranslate"><span class="pre">True</span></code>, return the percentile rank, i.e., the average
 rank divided by the number of valid elements, which lies in
 <span class="math notranslate nohighlight">\((0, 1]\)</span>.  If <code class="docutils literal notranslate"><span class="pre">False</span></code>, return the 1-based average
 rank, which lies in <span class="math notranslate nohighlight">\([1, N_{\text{valid}}]\)</span>.
@@ -226,7 +226,7 @@ output.</p>
 <dd class="field-odd"><p>Tensor</p>
 </dd>
 <dt class="field-even">Raises<span class="colon">:</span></dt>
-<dd class="field-even"><p><a class="reference external" href="https://docs.python.org/3/library/exceptions.html#TypeError" title="(in Python v3.14)"><strong>TypeError</strong></a> – If <code class="docutils literal notranslate"><span class="pre">x</span></code> is not a floating point tensor.</p>
+<dd class="field-even"><p><a class="reference external" href="https://docs.python.org/3/builtins/exceptions.html#TypeError" title="(in Python v3.15)"><strong>TypeError</strong></a> – If <code class="docutils literal notranslate"><span class="pre">x</span></code> is not a floating point tensor.</p>
 </dd>
 </dl>
 <p class="rubric">Example</p>

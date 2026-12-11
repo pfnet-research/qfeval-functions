@@ -197,8 +197,8 @@
 <dt class="field-odd">パラメータ<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
 <li><p><strong>x</strong> (<em>Tensor</em>) -- 入力テンソル。NaN 値はスキップされ、結果でも NaN のまま残ります。整数テンソルにはスキップすべき NaN 値が存在しないため、<code class="docutils literal notranslate"><span class="pre">x</span> <span class="pre">-</span> <span class="pre">QF.shift(x,</span> <span class="pre">shift,</span> <span class="pre">dim)</span></code> と同様に動作しますが、空いた位置が <a class="reference internal" href="qfeval_functions.functions.nanshift.html#qfeval_functions.functions.nanshift" title="qfeval_functions.functions.nanshift"><code class="xref py py-func docutils literal notranslate"><span class="pre">nanshift()</span></code></a> によって <code class="docutils literal notranslate"><span class="pre">0</span></code> で埋められる点が異なります。すなわち、最初の <code class="docutils literal notranslate"><span class="pre">shift</span></code> 個の要素はそのまま返されます。</p></li>
-<li><p><strong>shift</strong> (<a class="reference external" href="https://docs.python.org/3/library/functions.html#int" title="(in Python v3.14)"><em>int</em></a><em>, </em><em>optional</em>) -- 遡る有効位置の数。正の値は前の有効値との差分を、負の値は後続の有効値との差分を計算します。デフォルト値は 1 です。</p></li>
-<li><p><strong>dim</strong> (<a class="reference external" href="https://docs.python.org/3/library/functions.html#int" title="(in Python v3.14)"><em>int</em></a><em>, </em><em>optional</em>) -- 差分を計算する次元。デフォルトは -1 で、最後の次元を意味します。</p></li>
+<li><p><strong>shift</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em>, </em><em>optional</em>) -- 遡る有効位置の数。正の値は前の有効値との差分を、負の値は後続の有効値との差分を計算します。デフォルト値は 1 です。</p></li>
+<li><p><strong>dim</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em>, </em><em>optional</em>) -- 差分を計算する次元。デフォルトは -1 で、最後の次元を意味します。</p></li>
 </ul>
 </dd>
 <dt class="field-even">戻り値<span class="colon">:</span></dt>
@@ -208,7 +208,7 @@
 <dd class="field-odd"><p>Tensor</p>
 </dd>
 <dt class="field-even">例外<span class="colon">:</span></dt>
-<dd class="field-even"><p><a class="reference external" href="https://docs.python.org/3/library/exceptions.html#RuntimeError" title="(in Python v3.14)"><strong>RuntimeError</strong></a> -- <code class="docutils literal notranslate"><span class="pre">x</span></code> がブールテンソルの場合。PyTorch がブールテンソルの減算をサポートしていないためです。</p>
+<dd class="field-even"><p><a class="reference external" href="https://docs.python.org/3/builtins/exceptions.html#RuntimeError" title="(in Python v3.15)"><strong>RuntimeError</strong></a> -- <code class="docutils literal notranslate"><span class="pre">x</span></code> がブールテンソルの場合。PyTorch がブールテンソルの減算をサポートしていないためです。</p>
 </dd>
 </dl>
 <p class="rubric">サンプル</p>

@@ -229,13 +229,13 @@ windows no longer contain NaN values.</p>
 <li><p><strong>high</strong> (<em>Tensor</em>) – The input tensor containing high prices.</p></li>
 <li><p><strong>low</strong> (<em>Tensor</em>) – The input tensor containing low prices.</p></li>
 <li><p><strong>close</strong> (<em>Tensor</em>) – The input tensor containing closing prices.</p></li>
-<li><p><strong>k_span</strong> (<a class="reference external" href="https://docs.python.org/3/library/functions.html#int" title="(in Python v3.14)"><em>int</em></a><em>, </em><em>optional</em>) – The window size of the highest high and the lowest low used
+<li><p><strong>k_span</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em>, </em><em>optional</em>) – The window size of the highest high and the lowest low used
 for %K.  Default is 14.</p></li>
-<li><p><strong>d_span</strong> (<a class="reference external" href="https://docs.python.org/3/library/functions.html#int" title="(in Python v3.14)"><em>int</em></a><em>, </em><em>optional</em>) – The window size of the simple moving average used for %D.
+<li><p><strong>d_span</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em>, </em><em>optional</em>) – The window size of the simple moving average used for %D.
 Default is 3.</p></li>
-<li><p><strong>sd_span</strong> (<a class="reference external" href="https://docs.python.org/3/library/functions.html#int" title="(in Python v3.14)"><em>int</em></a><em>, </em><em>optional</em>) – The window size of the simple moving average used for Slow %D.
+<li><p><strong>sd_span</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em>, </em><em>optional</em>) – The window size of the simple moving average used for Slow %D.
 Default is 3.</p></li>
-<li><p><strong>dim</strong> (<a class="reference external" href="https://docs.python.org/3/library/functions.html#int" title="(in Python v3.14)"><em>int</em></a><em>, </em><em>optional</em>) – The dimension along which to compute the oscillator.
+<li><p><strong>dim</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em>, </em><em>optional</em>) – The dimension along which to compute the oscillator.
 Default is -1 (the last dimension).</p></li>
 </ul>
 </dd>
@@ -257,11 +257,11 @@ shape:</p>
 </dd>
 <dt class="field-even">Raises<span class="colon">:</span></dt>
 <dd class="field-even"><ul class="simple">
-<li><p><a class="reference external" href="https://docs.python.org/3/library/exceptions.html#ValueError" title="(in Python v3.14)"><strong>ValueError</strong></a> – If any of <code class="docutils literal notranslate"><span class="pre">k_span</span></code>, <code class="docutils literal notranslate"><span class="pre">d_span</span></code>, and <code class="docutils literal notranslate"><span class="pre">sd_span</span></code> is
+<li><p><a class="reference external" href="https://docs.python.org/3/builtins/exceptions.html#ValueError" title="(in Python v3.15)"><strong>ValueError</strong></a> – If any of <code class="docutils literal notranslate"><span class="pre">k_span</span></code>, <code class="docutils literal notranslate"><span class="pre">d_span</span></code>, and <code class="docutils literal notranslate"><span class="pre">sd_span</span></code> is
     not positive.</p></li>
-<li><p><a class="reference external" href="https://docs.python.org/3/library/exceptions.html#TypeError" title="(in Python v3.14)"><strong>TypeError</strong></a> – If any of <code class="docutils literal notranslate"><span class="pre">k_span</span></code>, <code class="docutils literal notranslate"><span class="pre">d_span</span></code>, and <code class="docutils literal notranslate"><span class="pre">sd_span</span></code> is
+<li><p><a class="reference external" href="https://docs.python.org/3/builtins/exceptions.html#TypeError" title="(in Python v3.15)"><strong>TypeError</strong></a> – If any of <code class="docutils literal notranslate"><span class="pre">k_span</span></code>, <code class="docutils literal notranslate"><span class="pre">d_span</span></code>, and <code class="docutils literal notranslate"><span class="pre">sd_span</span></code> is
     not an integer (<code class="docutils literal notranslate"><span class="pre">bool</span></code> is rejected).</p></li>
-<li><p><a class="reference external" href="https://docs.python.org/3/library/exceptions.html#TypeError" title="(in Python v3.14)"><strong>TypeError</strong></a> – If any of <code class="docutils literal notranslate"><span class="pre">high</span></code>, <code class="docutils literal notranslate"><span class="pre">low</span></code>, and <code class="docutils literal notranslate"><span class="pre">close</span></code> is not a
+<li><p><a class="reference external" href="https://docs.python.org/3/builtins/exceptions.html#TypeError" title="(in Python v3.15)"><strong>TypeError</strong></a> – If any of <code class="docutils literal notranslate"><span class="pre">high</span></code>, <code class="docutils literal notranslate"><span class="pre">low</span></code>, and <code class="docutils literal notranslate"><span class="pre">close</span></code> is not a
     floating point tensor.</p></li>
 </ul>
 </dd>

@@ -198,8 +198,8 @@
 <dt class="field-odd">パラメータ<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
 <li><p><strong>x</strong> (<em>Tensor</em>) -- 値を含む入力テンソル。浮動小数点テンソルである必要があります。無限大の値は有効な値であり、最小（<span class="math notranslate nohighlight">\(-\infty\)</span>）または最大（<span class="math notranslate nohighlight">\(+\infty\)</span>）の値として順位付けされます。</p></li>
-<li><p><strong>dim</strong> (<a class="reference external" href="https://docs.python.org/3/library/functions.html#int" title="(in Python v3.14)"><em>int</em></a><em>, </em><em>optional</em>) -- 要素を順位付けする次元。デフォルトは -1（最後の次元）です。</p></li>
-<li><p><strong>pct</strong> (<a class="reference external" href="https://docs.python.org/3/library/functions.html#bool" title="(in Python v3.14)"><em>bool</em></a><em>, </em><em>optional</em>) -- <code class="docutils literal notranslate"><span class="pre">True</span></code> の場合、パーセンタイル順位、すなわち平均順位を有効な要素数で除算した値を返します。この値は <span class="math notranslate nohighlight">\((0, 1]\)</span> の範囲にあります。<code class="docutils literal notranslate"><span class="pre">False</span></code> の場合、1 始まりの平均順位を返します。この値は <span class="math notranslate nohighlight">\([1, N_{\text{valid}}]\)</span> の範囲にあります。デフォルトは <code class="docutils literal notranslate"><span class="pre">True</span></code> です。</p></li>
+<li><p><strong>dim</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em>, </em><em>optional</em>) -- 要素を順位付けする次元。デフォルトは -1（最後の次元）です。</p></li>
+<li><p><strong>pct</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#bool" title="(in Python v3.15)"><em>bool</em></a><em>, </em><em>optional</em>) -- <code class="docutils literal notranslate"><span class="pre">True</span></code> の場合、パーセンタイル順位、すなわち平均順位を有効な要素数で除算した値を返します。この値は <span class="math notranslate nohighlight">\((0, 1]\)</span> の範囲にあります。<code class="docutils literal notranslate"><span class="pre">False</span></code> の場合、1 始まりの平均順位を返します。この値は <span class="math notranslate nohighlight">\([1, N_{\text{valid}}]\)</span> の範囲にあります。デフォルトは <code class="docutils literal notranslate"><span class="pre">True</span></code> です。</p></li>
 </ul>
 </dd>
 <dt class="field-even">戻り値<span class="colon">:</span></dt>
@@ -209,7 +209,7 @@
 <dd class="field-odd"><p>Tensor</p>
 </dd>
 <dt class="field-even">例外<span class="colon">:</span></dt>
-<dd class="field-even"><p><a class="reference external" href="https://docs.python.org/3/library/exceptions.html#TypeError" title="(in Python v3.14)"><strong>TypeError</strong></a> -- <code class="docutils literal notranslate"><span class="pre">x</span></code> が浮動小数点テンソルでない場合。</p>
+<dd class="field-even"><p><a class="reference external" href="https://docs.python.org/3/builtins/exceptions.html#TypeError" title="(in Python v3.15)"><strong>TypeError</strong></a> -- <code class="docutils literal notranslate"><span class="pre">x</span></code> が浮動小数点テンソルでない場合。</p>
 </dd>
 </dl>
 <p class="rubric">サンプル</p>

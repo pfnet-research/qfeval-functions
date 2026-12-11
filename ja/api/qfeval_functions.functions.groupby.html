@@ -194,7 +194,7 @@
 <dd class="field-odd"><ul class="simple">
 <li><p><strong>x</strong> (<em>Tensor</em>) -- グループ化する入力テンソル。</p></li>
 <li><p><strong>group_id</strong> (<em>Tensor</em>) -- <code class="docutils literal notranslate"><span class="pre">x.shape[dim]</span></code> と同じ長さの整数グループ識別子の 1 次元テンソル。各要素は、<code class="xref py py-attr docutils literal notranslate"><span class="pre">x</span></code> の対応する要素が属するグループを指定します。グループ ID は非負整数である必要があります。</p></li>
-<li><p><strong>dim</strong> (<a class="reference external" href="https://docs.python.org/3/library/functions.html#int" title="(in Python v3.14)"><em>int</em></a><em>, </em><em>optional</em>) -- 要素をグループ化する次元。デフォルトは -1（最後の次元）です。</p></li>
+<li><p><strong>dim</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em>, </em><em>optional</em>) -- 要素をグループ化する次元。デフォルトは -1（最後の次元）です。</p></li>
 <li><p><strong>empty_value</strong> (<em>scalar</em><em>, </em><em>optional</em>) -- グループサイズの最大値よりも要素数が少ないグループをパディングするために使用される値。デフォルトは <code class="docutils literal notranslate"><span class="pre">nan</span></code> です。</p></li>
 </ul>
 </dd>

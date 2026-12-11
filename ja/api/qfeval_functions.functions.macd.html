@@ -201,10 +201,10 @@
 <dt class="field-odd">パラメータ<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
 <li><p><strong>x</strong> (<em>Tensor</em>) -- 価格を含む入力テンソル。</p></li>
-<li><p><strong>fast_span</strong> (<a class="reference external" href="https://docs.python.org/3/library/functions.html#int" title="(in Python v3.14)"><em>int</em></a><em>, </em><em>optional</em>) -- 短期 EMA の期間（スパン）。正であり、かつ <code class="docutils literal notranslate"><span class="pre">slow_span</span></code> より小さい必要があります。デフォルトは 12 です。</p></li>
-<li><p><strong>slow_span</strong> (<a class="reference external" href="https://docs.python.org/3/library/functions.html#int" title="(in Python v3.14)"><em>int</em></a><em>, </em><em>optional</em>) -- 長期 EMA の期間（スパン）。正である必要があります。デフォルトは 26 です。</p></li>
-<li><p><strong>signal_span</strong> (<a class="reference external" href="https://docs.python.org/3/library/functions.html#int" title="(in Python v3.14)"><em>int</em></a><em>, </em><em>optional</em>) -- シグナルラインを得るために MACD ラインに適用される EMA の期間（スパン）。正である必要があります。デフォルトは 9 です。</p></li>
-<li><p><strong>dim</strong> (<a class="reference external" href="https://docs.python.org/3/library/functions.html#int" title="(in Python v3.14)"><em>int</em></a><em>, </em><em>optional</em>) -- MACD を計算する次元。デフォルトは -1（最後の次元）です。</p></li>
+<li><p><strong>fast_span</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em>, </em><em>optional</em>) -- 短期 EMA の期間（スパン）。正であり、かつ <code class="docutils literal notranslate"><span class="pre">slow_span</span></code> より小さい必要があります。デフォルトは 12 です。</p></li>
+<li><p><strong>slow_span</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em>, </em><em>optional</em>) -- 長期 EMA の期間（スパン）。正である必要があります。デフォルトは 26 です。</p></li>
+<li><p><strong>signal_span</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em>, </em><em>optional</em>) -- シグナルラインを得るために MACD ラインに適用される EMA の期間（スパン）。正である必要があります。デフォルトは 9 です。</p></li>
+<li><p><strong>dim</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em>, </em><em>optional</em>) -- MACD を計算する次元。デフォルトは -1（最後の次元）です。</p></li>
 </ul>
 </dd>
 <dt class="field-even">戻り値<span class="colon">:</span></dt>
@@ -221,8 +221,8 @@
 </dd>
 <dt class="field-even">例外<span class="colon">:</span></dt>
 <dd class="field-even"><ul class="simple">
-<li><p><a class="reference external" href="https://docs.python.org/3/library/exceptions.html#ValueError" title="(in Python v3.14)"><strong>ValueError</strong></a> -- いずれかのスパンが正でない場合、または <code class="docutils literal notranslate"><span class="pre">fast_span</span></code> が <code class="docutils literal notranslate"><span class="pre">slow_span</span></code> より小さくない場合。</p></li>
-<li><p><a class="reference external" href="https://docs.python.org/3/library/exceptions.html#TypeError" title="(in Python v3.14)"><strong>TypeError</strong></a> -- いずれかのスパンが整数でない場合（<code class="docutils literal notranslate"><span class="pre">bool</span></code> も拒否されます）。</p></li>
+<li><p><a class="reference external" href="https://docs.python.org/3/builtins/exceptions.html#ValueError" title="(in Python v3.15)"><strong>ValueError</strong></a> -- いずれかのスパンが正でない場合、または <code class="docutils literal notranslate"><span class="pre">fast_span</span></code> が <code class="docutils literal notranslate"><span class="pre">slow_span</span></code> より小さくない場合。</p></li>
+<li><p><a class="reference external" href="https://docs.python.org/3/builtins/exceptions.html#TypeError" title="(in Python v3.15)"><strong>TypeError</strong></a> -- いずれかのスパンが整数でない場合（<code class="docutils literal notranslate"><span class="pre">bool</span></code> も拒否されます）。</p></li>
 </ul>
 </dd>
 </dl>

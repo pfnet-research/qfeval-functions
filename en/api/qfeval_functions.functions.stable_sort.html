@@ -190,13 +190,13 @@
 dimension, guaranteeing that elements with equal values keep their
 original relative order (i.e., a stable sort).  NaN values are placed
 at the end, also preserving their original relative order.  Unlike
-<a class="reference external" href="https://docs.pytorch.org/docs/stable/generated/torch.sort.html#torch.sort" title="(in PyTorch v2.13)"><code class="xref py py-func docutils literal notranslate"><span class="pre">torch.sort()</span></code></a>, whose default algorithm does not guarantee
+<a class="reference external" href="https://docs.pytorch.org/docs/stable/generated/torch.sort.html#torch.sort" title="(in PyTorch v2.15)"><code class="xref py py-func docutils literal notranslate"><span class="pre">torch.sort()</span></code></a>, whose default algorithm does not guarantee
 stability, this function always returns deterministic indices.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
 <li><p><strong>x</strong> (<em>Tensor</em>) – The input tensor.</p></li>
-<li><p><strong>dim</strong> (<a class="reference external" href="https://docs.python.org/3/library/functions.html#int" title="(in Python v3.14)"><em>int</em></a><em>, </em><em>optional</em>) – The dimension along which to sort.
+<li><p><strong>dim</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em>, </em><em>optional</em>) – The dimension along which to sort.
 Default is -1 (the last dimension).</p></li>
 </ul>
 </dd>

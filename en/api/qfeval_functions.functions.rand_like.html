@@ -188,7 +188,7 @@
 <span class="sig-name descname"><span class="pre">rand_like</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">input</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">dtype</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">device</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/qfeval_functions/functions/rand_like.html#rand_like"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#qfeval_functions.functions.rand_like" title="Link to this definition"></a></dt>
 <dd><p>Returns a tensor with the same size as <code class="docutils literal notranslate"><span class="pre">input</span></code> that is filled with
 random numbers from a uniform distribution on the interval <span class="math notranslate nohighlight">\([0, 1)\)</span>.</p>
-<p>Unlike <a class="reference external" href="https://docs.pytorch.org/docs/stable/generated/torch.rand_like.html#torch.rand_like" title="(in PyTorch v2.13)"><code class="xref py py-func docutils literal notranslate"><span class="pre">torch.rand_like()</span></code></a>, if the seed is fixed with
+<p>Unlike <a class="reference external" href="https://docs.pytorch.org/docs/stable/generated/torch.rand_like.html#torch.rand_like" title="(in PyTorch v2.15)"><code class="xref py py-func docutils literal notranslate"><span class="pre">torch.rand_like()</span></code></a>, if the seed is fixed with
 <a class="reference internal" href="qfeval_functions.random.seed.html#qfeval_functions.random.seed" title="qfeval_functions.random.seed"><code class="xref py py-func docutils literal notranslate"><span class="pre">qfeval_functions.random.seed()</span></code></a>, the result must be reproducible on
 any device.  See <a class="reference internal" href="qfeval_functions.functions.rand.html#qfeval_functions.functions.rand" title="qfeval_functions.functions.rand"><code class="xref py py-func docutils literal notranslate"><span class="pre">rand()</span></code></a> for details.</p>
 <dl class="field-list simple">
@@ -196,9 +196,9 @@ any device.  See <a class="reference internal" href="qfeval_functions.functions.
 <dd class="field-odd"><ul class="simple">
 <li><p><strong>input</strong> (<em>Tensor</em>) – The input tensor whose shape, dtype, and device determine those
 of the output tensor.</p></li>
-<li><p><strong>dtype</strong> (<a class="reference external" href="https://docs.pytorch.org/docs/stable/tensor_attributes.html#torch.dtype" title="(in PyTorch v2.13)"><em>torch.dtype</em></a><em>, </em><em>optional</em>) – The desired data type of the returned tensor.
+<li><p><strong>dtype</strong> (<a class="reference external" href="https://docs.pytorch.org/docs/stable/tensor_attributes.html#torch.dtype" title="(in PyTorch v2.15)"><em>torch.dtype</em></a><em>, </em><em>optional</em>) – The desired data type of the returned tensor.
 Default is the dtype of <code class="docutils literal notranslate"><span class="pre">input</span></code>.</p></li>
-<li><p><strong>device</strong> (<a class="reference external" href="https://docs.pytorch.org/docs/stable/tensor_attributes.html#torch.device" title="(in PyTorch v2.13)"><em>torch.device</em></a><em>, </em><em>optional</em>) – The desired device of the returned tensor.
+<li><p><strong>device</strong> (<a class="reference external" href="https://docs.pytorch.org/docs/stable/tensor_attributes.html#torch.device" title="(in PyTorch v2.15)"><em>torch.device</em></a><em>, </em><em>optional</em>) – The desired device of the returned tensor.
 Default is the device of <code class="docutils literal notranslate"><span class="pre">input</span></code>.</p></li>
 </ul>
 </dd>

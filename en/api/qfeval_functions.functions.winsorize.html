@@ -200,11 +200,11 @@ applied to each slice along <code class="xref py py-attr docutils literal notran
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
 <li><p><strong>x</strong> (<em>Tensor</em>) – The input tensor containing values.</p></li>
-<li><p><strong>lower</strong> (<a class="reference external" href="https://docs.python.org/3/library/functions.html#float" title="(in Python v3.14)"><em>float</em></a><em>, </em><em>optional</em>) – The quantile used as the lower clipping bound.  Must
+<li><p><strong>lower</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em>, </em><em>optional</em>) – The quantile used as the lower clipping bound.  Must
 satisfy <code class="docutils literal notranslate"><span class="pre">0</span> <span class="pre">&lt;=</span> <span class="pre">lower</span> <span class="pre">&lt;=</span> <span class="pre">upper</span> <span class="pre">&lt;=</span> <span class="pre">1</span></code>.  Default is 0.05.</p></li>
-<li><p><strong>upper</strong> (<a class="reference external" href="https://docs.python.org/3/library/functions.html#float" title="(in Python v3.14)"><em>float</em></a><em>, </em><em>optional</em>) – The quantile used as the upper clipping bound.  Must
+<li><p><strong>upper</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em>, </em><em>optional</em>) – The quantile used as the upper clipping bound.  Must
 satisfy <code class="docutils literal notranslate"><span class="pre">0</span> <span class="pre">&lt;=</span> <span class="pre">lower</span> <span class="pre">&lt;=</span> <span class="pre">upper</span> <span class="pre">&lt;=</span> <span class="pre">1</span></code>.  Default is 0.95.</p></li>
-<li><p><strong>dim</strong> (<em>None</em><em>, </em><a class="reference external" href="https://docs.python.org/3/library/functions.html#int" title="(in Python v3.14)"><em>int</em></a><em>, or </em><a class="reference external" href="https://docs.python.org/3/library/stdtypes.html#tuple" title="(in Python v3.14)"><em>tuple</em></a><em> of </em><em>ints</em><em>, </em><em>optional</em>) – The dimension(s) along which to compute the quantile
+<li><p><strong>dim</strong> (<em>None</em><em>, </em><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em>, or </em><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple" title="(in Python v3.15)"><em>tuple</em></a><em> of </em><em>ints</em><em>, </em><em>optional</em>) – The dimension(s) along which to compute the quantile
 bounds.  If None, the bounds are computed over all
 elements.  Default is -1, so each cross section along the
 last dimension is winsorized independently.</p></li>
@@ -218,7 +218,7 @@ to the quantile bounds.  NaN values remain NaN.</p>
 <dd class="field-odd"><p>Tensor</p>
 </dd>
 <dt class="field-even">Raises<span class="colon">:</span></dt>
-<dd class="field-even"><p><a class="reference external" href="https://docs.python.org/3/library/exceptions.html#ValueError" title="(in Python v3.14)"><strong>ValueError</strong></a> – If <code class="docutils literal notranslate"><span class="pre">0</span> <span class="pre">&lt;=</span> <span class="pre">lower</span> <span class="pre">&lt;=</span> <span class="pre">upper</span> <span class="pre">&lt;=</span> <span class="pre">1</span></code> is violated.</p>
+<dd class="field-even"><p><a class="reference external" href="https://docs.python.org/3/builtins/exceptions.html#ValueError" title="(in Python v3.15)"><strong>ValueError</strong></a> – If <code class="docutils literal notranslate"><span class="pre">0</span> <span class="pre">&lt;=</span> <span class="pre">lower</span> <span class="pre">&lt;=</span> <span class="pre">upper</span> <span class="pre">&lt;=</span> <span class="pre">1</span></code> is violated.</p>
 </dd>
 </dl>
 <p class="rubric">Example</p>

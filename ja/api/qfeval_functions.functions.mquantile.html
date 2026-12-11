@@ -200,9 +200,9 @@
 <dt class="field-odd">パラメータ<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
 <li><p><strong>x</strong> (<em>Tensor</em>) -- 値を含む入力テンソル。浮動小数点テンソルである必要があります。</p></li>
-<li><p><strong>span</strong> (<a class="reference external" href="https://docs.python.org/3/library/functions.html#int" title="(in Python v3.14)"><em>int</em></a>) -- スライディングウィンドウのサイズ。正の値である必要があります。</p></li>
-<li><p><strong>q</strong> (<a class="reference external" href="https://docs.python.org/3/library/functions.html#float" title="(in Python v3.14)"><em>float</em></a>) -- 計算する分位点。<code class="docutils literal notranslate"><span class="pre">[0,</span> <span class="pre">1]</span></code> の範囲である必要があります。</p></li>
-<li><p><strong>dim</strong> (<a class="reference external" href="https://docs.python.org/3/library/functions.html#int" title="(in Python v3.14)"><em>int</em></a><em>, </em><em>optional</em>) -- 移動分位点を計算する次元。デフォルトは -1（最後の次元）です。</p></li>
+<li><p><strong>span</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a>) -- スライディングウィンドウのサイズ。正の値である必要があります。</p></li>
+<li><p><strong>q</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a>) -- 計算する分位点。<code class="docutils literal notranslate"><span class="pre">[0,</span> <span class="pre">1]</span></code> の範囲である必要があります。</p></li>
+<li><p><strong>dim</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em>, </em><em>optional</em>) -- 移動分位点を計算する次元。デフォルトは -1（最後の次元）です。</p></li>
 <li><p><strong>algorithm</strong> (<em>{&quot;auto&quot;</em><em>, </em><em>&quot;sort&quot;</em><em>, </em><em>&quot;wavelet&quot;}</em><em>, </em><em>optional</em>) -- 使用する実装。<code class="docutils literal notranslate"><span class="pre">&quot;sort&quot;</span></code> は従来の全ウィンドウソート、<code class="docutils literal notranslate"><span class="pre">&quot;wavelet&quot;</span></code> は Wavelet Matrix による一括範囲選択を使用します。<code class="docutils literal notranslate"><span class="pre">&quot;auto&quot;</span></code> （デフォルト）は両者を切り替え、端点分位点を線形時間の移動極値として処理する最適化も行います。</p></li>
 </ul>
 </dd>
@@ -214,11 +214,11 @@
 </dd>
 <dt class="field-even">例外<span class="colon">:</span></dt>
 <dd class="field-even"><ul class="simple">
-<li><p><a class="reference external" href="https://docs.python.org/3/library/exceptions.html#TypeError" title="(in Python v3.14)"><strong>TypeError</strong></a> -- <code class="docutils literal notranslate"><span class="pre">span</span></code> が整数でない場合（<code class="docutils literal notranslate"><span class="pre">bool</span></code> も拒否されます）。</p></li>
-<li><p><a class="reference external" href="https://docs.python.org/3/library/exceptions.html#ValueError" title="(in Python v3.14)"><strong>ValueError</strong></a> -- <code class="docutils literal notranslate"><span class="pre">span</span></code> が正でない場合。</p></li>
-<li><p><a class="reference external" href="https://docs.python.org/3/library/exceptions.html#ValueError" title="(in Python v3.14)"><strong>ValueError</strong></a> -- <code class="docutils literal notranslate"><span class="pre">q</span></code> が <code class="docutils literal notranslate"><span class="pre">[0,</span> <span class="pre">1]</span></code> の範囲にない場合。</p></li>
-<li><p><a class="reference external" href="https://docs.python.org/3/library/exceptions.html#TypeError" title="(in Python v3.14)"><strong>TypeError</strong></a> -- <code class="docutils literal notranslate"><span class="pre">x</span></code> が浮動小数点テンソルでない場合。</p></li>
-<li><p><a class="reference external" href="https://docs.python.org/3/library/exceptions.html#ValueError" title="(in Python v3.14)"><strong>ValueError</strong></a> -- <code class="docutils literal notranslate"><span class="pre">algorithm</span></code> がサポート対象の実装でない場合。</p></li>
+<li><p><a class="reference external" href="https://docs.python.org/3/builtins/exceptions.html#TypeError" title="(in Python v3.15)"><strong>TypeError</strong></a> -- <code class="docutils literal notranslate"><span class="pre">span</span></code> が整数でない場合（<code class="docutils literal notranslate"><span class="pre">bool</span></code> も拒否されます）。</p></li>
+<li><p><a class="reference external" href="https://docs.python.org/3/builtins/exceptions.html#ValueError" title="(in Python v3.15)"><strong>ValueError</strong></a> -- <code class="docutils literal notranslate"><span class="pre">span</span></code> が正でない場合。</p></li>
+<li><p><a class="reference external" href="https://docs.python.org/3/builtins/exceptions.html#ValueError" title="(in Python v3.15)"><strong>ValueError</strong></a> -- <code class="docutils literal notranslate"><span class="pre">q</span></code> が <code class="docutils literal notranslate"><span class="pre">[0,</span> <span class="pre">1]</span></code> の範囲にない場合。</p></li>
+<li><p><a class="reference external" href="https://docs.python.org/3/builtins/exceptions.html#TypeError" title="(in Python v3.15)"><strong>TypeError</strong></a> -- <code class="docutils literal notranslate"><span class="pre">x</span></code> が浮動小数点テンソルでない場合。</p></li>
+<li><p><a class="reference external" href="https://docs.python.org/3/builtins/exceptions.html#ValueError" title="(in Python v3.15)"><strong>ValueError</strong></a> -- <code class="docutils literal notranslate"><span class="pre">algorithm</span></code> がサポート対象の実装でない場合。</p></li>
 </ul>
 </dd>
 </dl>

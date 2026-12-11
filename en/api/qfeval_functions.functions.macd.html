@@ -205,13 +205,13 @@ span-to-alpha mapping <span class="math notranslate nohighlight">\(\alpha_n = 2 
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
 <li><p><strong>x</strong> (<em>Tensor</em>) – The input tensor containing prices.</p></li>
-<li><p><strong>fast_span</strong> (<a class="reference external" href="https://docs.python.org/3/library/functions.html#int" title="(in Python v3.14)"><em>int</em></a><em>, </em><em>optional</em>) – The span of the fast EMA.  Must be positive and less than
+<li><p><strong>fast_span</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em>, </em><em>optional</em>) – The span of the fast EMA.  Must be positive and less than
 <code class="docutils literal notranslate"><span class="pre">slow_span</span></code>.  Default is 12.</p></li>
-<li><p><strong>slow_span</strong> (<a class="reference external" href="https://docs.python.org/3/library/functions.html#int" title="(in Python v3.14)"><em>int</em></a><em>, </em><em>optional</em>) – The span of the slow EMA.  Must be positive.
+<li><p><strong>slow_span</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em>, </em><em>optional</em>) – The span of the slow EMA.  Must be positive.
 Default is 26.</p></li>
-<li><p><strong>signal_span</strong> (<a class="reference external" href="https://docs.python.org/3/library/functions.html#int" title="(in Python v3.14)"><em>int</em></a><em>, </em><em>optional</em>) – The span of the EMA applied to the MACD line to obtain the
+<li><p><strong>signal_span</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em>, </em><em>optional</em>) – The span of the EMA applied to the MACD line to obtain the
 signal line.  Must be positive.  Default is 9.</p></li>
-<li><p><strong>dim</strong> (<a class="reference external" href="https://docs.python.org/3/library/functions.html#int" title="(in Python v3.14)"><em>int</em></a><em>, </em><em>optional</em>) – The dimension along which to compute MACD.
+<li><p><strong>dim</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em>, </em><em>optional</em>) – The dimension along which to compute MACD.
 Default is -1 (the last dimension).</p></li>
 </ul>
 </dd>
@@ -229,9 +229,9 @@ Default is -1 (the last dimension).</p></li>
 </dd>
 <dt class="field-even">Raises<span class="colon">:</span></dt>
 <dd class="field-even"><ul class="simple">
-<li><p><a class="reference external" href="https://docs.python.org/3/library/exceptions.html#ValueError" title="(in Python v3.14)"><strong>ValueError</strong></a> – If a span is not positive, or if <code class="docutils literal notranslate"><span class="pre">fast_span</span></code> is not
+<li><p><a class="reference external" href="https://docs.python.org/3/builtins/exceptions.html#ValueError" title="(in Python v3.15)"><strong>ValueError</strong></a> – If a span is not positive, or if <code class="docutils literal notranslate"><span class="pre">fast_span</span></code> is not
     less than <code class="docutils literal notranslate"><span class="pre">slow_span</span></code>.</p></li>
-<li><p><a class="reference external" href="https://docs.python.org/3/library/exceptions.html#TypeError" title="(in Python v3.14)"><strong>TypeError</strong></a> – If a span is not an integer (<code class="docutils literal notranslate"><span class="pre">bool</span></code> is rejected).</p></li>
+<li><p><a class="reference external" href="https://docs.python.org/3/builtins/exceptions.html#TypeError" title="(in Python v3.15)"><strong>TypeError</strong></a> – If a span is not an integer (<code class="docutils literal notranslate"><span class="pre">bool</span></code> is rejected).</p></li>
 </ul>
 </dd>
 </dl>
